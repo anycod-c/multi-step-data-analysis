@@ -1,0 +1,26 @@
+{
+  "_note": "示例（EXAMPLE ONLY）：由 make_partial_result.py 对 example_case.json 生成的骨架形态；数值全部为 null/占位，不代表任何真实结果。",
+  "case_id": "example-synthetic-v4",
+  "status": "partial",
+  "n_rows_clean": null,
+  "group_summary_table": null,
+  "group_comparison": null,
+  "outlier_count": null,
+  "label_match_rate": null,
+  "figure_main": null,
+  "output_contract_fields": ["n_rows_clean", "group_summary_table", "group_comparison", "outlier_count", "label_match_rate", "figure_main"],
+  "sources": [
+    {"path": "/input/measurements.csv", "role": "raw", "bytes": 0, "sha256": "<64 hex>", "rows": null}
+  ],
+  "data_profile": {},
+  "cleaning": {"rules": [], "steps": [], "rule_order": [], "row_balance": {}, "exception_counts": {}},
+  "statistics": [],
+  "group_stats": [],
+  "pairwise": [],
+  "figures": [],
+  "uncertainty": ["尚未完成：清洗/统计/图表/报告"],
+  "change_records": [{"time": "<ISO>", "step": "skeleton", "action": "make_partial_result", "detail": "骨架由 make_partial_result.py 生成，分析尚未开始"}],
+  "environment": {"started_at": "<ISO>", "python": "<ver>"},
+  "files": {},
+  "verification": {}
+}

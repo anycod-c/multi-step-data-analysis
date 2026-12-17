@@ -1,0 +1,14 @@
+{
+  "_note": "示例（EXAMPLE ONLY）：仅用于说明 case.json 的结构与 Skill 的接口，不是正式案例，也不包含任何真实数据集。output_contract 可以是 list[str] / list[dict(name)] / dict / {fields:[...]} 四种形态之一，这里演示 list[dict] 形态。",
+  "case_id": "example-synthetic-v4",
+  "inputs": ["measurements.csv", "lookup.db", "dictionary.md"],
+  "output_contract": [
+    {"name": "n_rows_clean", "type": "integer", "description": "清洗后行数"},
+    {"name": "group_summary_table", "type": "table", "description": "按任务要求的分组统计表：每组 n、mean、sd、median、q1、q3"},
+    {"name": "group_comparison", "type": "object", "description": "多组比较结果：method, statistic, p_value, pairwise[]"},
+    {"name": "outlier_count", "type": "integer", "description": "被标记为异常值的记录数（组内 |z|>3, ddof=1）"},
+    {"name": "label_match_rate", "type": "number", "description": "标签映射到规范取值的比例（0–1）"},
+    {"name": "figure_main", "type": "string", "description": "主图文件相对路径"}
+  ],
+  "constraints": ["不要删除异常值，只标记", "报告必须给出清洗规则与行数变化", "规则按本任务出现的顺序执行"]
+}
